@@ -2,5 +2,7 @@
   "name": "GEOMETRI ISLAMI",
   "description": "Media pembelajaran matematika interaktif materi Bangun Datar kelas VII SMP yang terintegrasi nilai-nilai keislaman.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
