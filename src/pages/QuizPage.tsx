@@ -102,12 +102,12 @@ export const QuizPage: React.FC<QuizPageProps> = ({ quizId }) => {
   const checkAnswer = () => {
     if (!answerInput.trim() || questionResolved) return;
 
-    const normalizedStudent = answerInput.trim().toLowerCase().replace(',', '.');
+    const normalizedStudent = answerInput.trim().toLowerCase();
     const normalizedCorrect = currentQ.correctAnswer.trim().toLowerCase();
 
     const isMatch =
       currentQ.type === 'numeric'
-        ? Number(normalizedStudent) === Number(normalizedCorrect)
+        ? Number(normalizedStudent.replace(',', '.')) === Number(normalizedCorrect.replace(',', '.'))
         : normalizedStudent === normalizedCorrect;
 
     if (isMatch) {

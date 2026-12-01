@@ -834,6 +834,18 @@ export const InteractiveTriangleVisualizer: React.FC = () => {
 
   const perimeter = Number((sAB + sBC + sAC).toFixed(1));
   const area = Number((0.5 * sAB * heightCm).toFixed(1));
+
+  // Scale vertex positions visually based on slider `scale` (4..20) around (160, 130)
+  const zoom = 0.44 + ((scale - 4) / 16) * 0.6;
+  const anchorX = 160;
+  const anchorY = 130;
+  ax = anchorX + (ax - anchorX) * zoom;
+  ay = anchorY + (ay - anchorY) * zoom;
+  bx = anchorX + (bx - anchorX) * zoom;
+  by = anchorY + (by - anchorY) * zoom;
+  cx = anchorX + (cx - anchorX) * zoom;
+  cy = anchorY + (cy - anchorY) * zoom;
+
   const midACx = (ax + cx) / 2;
   const midACy = (ay + cy) / 2;
 
@@ -890,14 +902,17 @@ export const InteractiveTriangleVisualizer: React.FC = () => {
             <circle cx={cx} cy={cy} r="4.5" fill="#2599FF" />
 
             {/* Vertex & angle labels */}
-            <text x={ax - 12} y={ay + 18} className="text-xs font-bold fill-[#0A2616]">
+            <text x={ax - 6} y={ay + 18} textAnchor="end" className="text-xs font-bold fill-[#0A2616]">
               A ({angA}°)
             </text>
-            <text x={bx - 16} y={by + 18} className="text-xs font-bold fill-[#0A2616]">
+            <text x={bx + 6} y={by + 18} textAnchor="start" className="text-xs font-bold fill-[#0A2616]">
               B ({angB}°)
             </text>
-            <text x={cx - 14} y={cy - 12} className="text-xs font-bold fill-[#0A2616]">
+            <text x={cx} y={cy - 12} textAnchor="middle" className="text-xs font-bold fill-[#0A2616]">
               C ({angC}°)
+            </text>
+            <text x={(ax + bx) / 2} y={ay + 18} textAnchor="middle" className="text-[11px] font-bold fill-[#087F2E]">
+              {sAB} cm
             </text>
 
             {/* Annotated Arrows */}
@@ -1073,10 +1088,10 @@ export const InteractivePolygonVisualizer: React.FC = () => {
 
   const info = POLYGON_DATA[sides];
 
-  // Generate SVG points inside 340x250 viewbox
+  // Generate SVG points inside 340x250 viewbox, scaled by sideLen when regular
   const cx = 170;
   const cy = 128;
-  const r = 74;
+  const r = isRegular ? 36 + ((sideLen - 2) / 23) * 52 : 74;
   const points: { x: number; y: number }[] = [];
 
   for (let i = 0; i < sides; i++) {
@@ -1175,6 +1190,11 @@ export const InteractivePolygonVisualizer: React.FC = () => {
             {points.map((p, idx) => (
               <circle key={idx} cx={p.x} cy={p.y} r="4.5" fill="#2599FF" />
             ))}
+            {isRegular && (
+              <text x={cx} y={cy + 4} textAnchor="middle" className="text-xs font-bold fill-[#087F2E]">
+                s = {sideLen} cm
+              </text>
+            )}
 
             {showParts && (
               <g>
