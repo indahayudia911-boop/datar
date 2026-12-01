@@ -1,0 +1,978 @@
+# PROMPT PEMBUATAN WEBSITE MEDIA PEMBELAJARAN MATEMATIKA TERINTEGRASI NILAI-NILAI ISLAM
+
+## GEOMETRI ISLAMI: MENJELAJAHI KEINDAHAN BANGUN DATAR
+
+Bertindaklah sebagai web developer profesional, UI/UX designer, ahli media pembelajaran matematika, dan pengembang media pembelajaran digital berbasis nilai-nilai Islam.
+
+Saya ingin membuat sebuah website media pembelajaran matematika interaktif untuk siswa SMP kelas VII dengan materi **Bangun Datar** yang terintegrasi dengan nilai-nilai keislaman.
+
+Website ini harus menjadi media pembelajaran digital yang lengkap, interaktif, menarik, edukatif, dan memiliki nuansa Islami yang kuat.
+
+Website tidak boleh hanya berisi teks dan gambar. Siswa harus dapat berinteraksi dengan materi, mengeksplorasi bangun datar, menggunakan kalkulator, menyelesaikan misi, mengerjakan kuis, mendapatkan petunjuk, membaca pembahasan, mengisi refleksi, dan memperoleh penghargaan berdasarkan aktivitas belajarnya.
+
+Buat website yang benar-benar berfungsi, bukan sekadar desain atau mockup.
+
+---
+
+# A. IDENTITAS WEBSITE
+
+**Nama website: GEOMETRI ISLAMI**
+
+**Tema:**
+"Menjelajahi Keindahan Bangun Datar dalam Perspektif Islam"
+
+**Tagline:**
+"Mengenal Bentuk, Memahami Ukuran, Menemukan Keindahan Ciptaan Allah."
+
+Konsep utama website adalah menghubungkan pembelajaran geometri dengan kehidupan sehari-hari, arsitektur Islam, ornamen masjid, keteraturan bentuk, serta nilai-nilai yang terkandung dalam Al-Qur'an.
+
+Target pengguna adalah siswa SMP kelas VII. Gunakan bahasa yang komunikatif, sederhana, dan menyenangkan.
+
+# B. DESAIN VISUAL DAN TEMA WARNA
+
+Gunakan konsep desain:
+
+**Cute Islamic Geometry – Fun, Colorful, Modern, and Educational.**
+
+Saya menginginkan website yang Islami, lucu, ceria, estetik, dan modern. Desain harus menarik untuk siswa SMP, tetapi tidak terlalu kekanak-kanakan.
+
+### 1. Warna utama
+
+Gunakan kombinasi tiga warna utama:
+
+- Hijau pastel: identitas Islami, ketenangan, dan kesegaran.
+- Biru pastel: kenyamanan dan kesan edukatif.
+- Kuning pastel: keceriaan dan semangat belajar.
+
+Tambahkan putih dan krem sebagai warna penyeimbang.
+
+Rekomendasi kode warna:
+
+| Warna | Kode |
+|---|---|
+| Hijau pastel | #A8D5BA |
+| Hijau tua | #287A58 |
+| Hijau muda | #E4F3E8 |
+| Biru pastel | #A9D6F5 |
+| Biru muda | #D9EEFF |
+| Kuning pastel | #FFE28A |
+| Kuning lembut | #FFF3C4 |
+| Putih | #FFFFFF |
+| Krem | #FFFDF5 |
+
+### 2. Gaya desain
+
+- Gunakan kartu dengan sudut membulat.
+- Gunakan ilustrasi bangun datar yang lucu dan berwarna.
+- Tambahkan ornamen geometri Islam seperti bintang, segi enam, dan pola simetris.
+- Tambahkan ilustrasi masjid, bulan sabit, dan bintang dengan gaya kartun modern.
+- Gunakan ikon yang sederhana dan menarik.
+- Tambahkan animasi transisi yang lembut.
+- Gunakan tombol dengan efek hover.
+- Gunakan progress bar yang menarik.
+- Gunakan font Poppins, Nunito, atau Quicksand.
+- Pastikan teks mudah dibaca.
+- Hindari ornamen berlebihan.
+
+Seluruh halaman harus memiliki identitas visual yang konsisten.
+
+# C. NAVIGATION BAR / MENU UTAMA
+
+Buat navbar yang selalu terlihat di bagian atas website (sticky navbar).
+
+Di sebelah kiri terdapat logo dan nama GEOMETRI ISLAMI. Di sebelah kanan terdapat menu navigasi.
+
+Menu wajib:
+
+1. Beranda
+2. Petunjuk
+3. Tujuan Pembelajaran
+4. Pertemuan 1
+5. Pertemuan 2
+6. Eksplorasi Bangun Datar
+7. Kalkulator Geometri
+8. Misi Geometri
+9. Kartu Hikmah
+10. Sejarah Geometri Islam
+11. Rekap Nilai
+12. Refleksi
+
+Tambahkan ikon pada setiap menu.
+
+Ketentuan:
+- Menu Pertemuan 1 dan Pertemuan 2 harus terlihat langsung pada navbar.
+- Keduanya merupakan menu utama, bukan submenu tersembunyi.
+- Setiap menu dapat diklik dan menuju halaman yang sesuai.
+- Berikan indikator menu aktif.
+- Pada smartphone, gunakan hamburger menu.
+- Jika jumlah menu terlalu banyak untuk layar desktop, gunakan pengaturan navigasi yang rapi tanpa menghilangkan akses ke menu utama.
+
+Tambahkan ikon profil siswa di bagian kanan navbar yang menampilkan nama, level, dan jumlah XP.
+
+# D. HALAMAN BERANDA
+
+Buat halaman beranda yang menarik dan menjadi halaman pertama saat siswa membuka website.
+
+Isi beranda:
+
+1. Logo GEOMETRI ISLAMI.
+2. Judul "Selamat Datang di Dunia Geometri Islami".
+3. Tagline pembelajaran.
+4. Ilustrasi masjid dengan ornamen geometris.
+5. Pengantar hubungan matematika dan Islam.
+6. Pesan inspirasi Islami.
+7. Kutipan ayat Al-Qur'an yang relevan dengan keteraturan, ukuran, atau penciptaan Allah.
+8. Tombol "Mulai Belajar".
+9. Kartu Pertemuan 1.
+10. Kartu Pertemuan 2.
+11. Informasi materi yang akan dipelajari.
+
+Tampilkan dua kartu utama:
+
+**PERTEMUAN 1**
+Persegi dan Persegi Panjang.
+
+**PERTEMUAN 2**
+Segitiga dan Segi Banyak.
+
+Masing-masing kartu memiliki ilustrasi, deskripsi, dan tombol "Pelajari Sekarang".
+
+Tambahkan bagian "Perjalanan Belajarmu" yang menampilkan:
+- Level siswa.
+- Total XP.
+- Progress belajar.
+- Jumlah misi yang diselesaikan.
+- Lencana yang diperoleh.
+
+# E. PETUNJUK PENGGUNAAN
+
+Buat halaman khusus berisi panduan penggunaan website.
+
+Jelaskan:
+- Cara mengakses menu.
+- Cara mempelajari materi.
+- Cara menggunakan visualisasi.
+- Cara menggunakan kalkulator.
+- Cara menjalankan misi.
+- Cara mengerjakan kuis.
+- Cara menggunakan fitur clue.
+- Cara melihat pembahasan.
+- Cara mengisi refleksi.
+- Cara mendapatkan XP dan lencana.
+- Cara melihat rekap nilai.
+
+Gunakan ilustrasi sederhana dan bahasa yang mudah dipahami.
+
+# F. TUJUAN PEMBELAJARAN
+
+Buat halaman khusus berisi capaian pembelajaran dan tujuan pembelajaran materi bangun datar kelas VII.
+
+Tujuan pembelajaran mencakup kemampuan siswa untuk:
+
+1. Mengidentifikasi berbagai jenis bangun datar.
+2. Menjelaskan pengertian dan sifat-sifat persegi, persegi panjang, segitiga, dan segi banyak.
+3. Mengidentifikasi sisi, titik sudut, dan besar sudut.
+4. Menentukan keliling dan luas bangun datar.
+5. Menyelesaikan permasalahan kontekstual yang berkaitan dengan bangun datar.
+6. Menghubungkan konsep bangun datar dengan pola geometris dan arsitektur Islam.
+
+Tambahkan nilai karakter Islami:
+- Ketelitian.
+- Kejujuran.
+- Kedisiplinan.
+- Kreativitas.
+- Rasa syukur.
+- Kesabaran.
+- Menghargai keteraturan dan keindahan ciptaan Allah.
+
+# G. MATERI PERTEMUAN 1: PERSEGI DAN PERSEGI PANJANG
+
+Buat halaman tersendiri yang dapat diakses melalui menu Pertemuan 1.
+
+Judul:
+
+**PERTEMUAN 1 – MENGENAL PERSEGI DAN PERSEGI PANJANG**
+
+Susun materi dengan urutan berikut.
+
+### 1. Pengantar Islami
+
+Berikan cerita pembuka yang menghubungkan persegi dan persegi panjang dengan kehidupan sehari-hari dan arsitektur Islam.
+
+Contoh:
+- Keramik lantai masjid.
+- Susunan ubin musala.
+- Jendela masjid.
+- Ornamen dinding.
+- Pintu dan dekorasi bangunan Islam.
+
+Tampilkan ilustrasi dan tandai bentuk geometri yang dapat ditemukan.
+
+### 2. Materi Persegi
+
+Jelaskan secara lengkap:
+- Pengertian persegi.
+- Unsur-unsur persegi.
+- Jumlah sisi dan titik sudut.
+- Sifat-sifat persegi.
+- Besar setiap sudut.
+- Diagonal persegi.
+- Rumus keliling.
+- Rumus luas.
+
+Berikan gambar persegi dengan keterangan setiap bagiannya.
+
+**Visualisasi interaktif persegi:**
+
+Buat bangun persegi yang dapat diubah ukurannya menggunakan slider.
+
+Ketika siswa menggeser slider:
+- Panjang sisi berubah.
+- Ukuran gambar berubah.
+- Keempat sudut tetap ditandai 90°.
+- Semua sisi terlihat sama panjang.
+- Diagonal dapat ditampilkan atau disembunyikan.
+- Keliling berubah otomatis.
+- Luas berubah otomatis.
+
+### 3. Materi Persegi Panjang
+
+Jelaskan:
+- Pengertian persegi panjang.
+- Unsur-unsur persegi panjang.
+- Jumlah sisi dan titik sudut.
+- Sifat-sifat persegi panjang.
+- Besar setiap sudut.
+- Sisi yang berhadapan.
+- Diagonal.
+- Rumus keliling.
+- Rumus luas.
+
+**Visualisasi interaktif persegi panjang:**
+
+- Slider panjang.
+- Slider lebar.
+- Gambar berubah otomatis.
+- Tampilkan panjang dan lebar.
+- Tandai empat sudut sebesar 90°.
+- Tunjukkan pasangan sisi berhadapan yang sama panjang.
+- Tampilkan diagonal.
+- Hitung luas dan keliling secara otomatis.
+
+### 4. Contoh Soal
+
+Sediakan dua contoh soal lengkap.
+
+**Contoh soal biasa:**
+
+Sebuah persegi memiliki panjang sisi 8 cm. Tentukan keliling dan luasnya.
+
+**Contoh soal kontekstual Islami:**
+
+Sebuah lantai musala berbentuk persegi memiliki panjang sisi 12 meter. Pengurus musala ingin memasang pembatas dekoratif di sepanjang tepi lantai dan memasang keramik pada seluruh permukaannya.
+
+Tentukan panjang pembatas yang diperlukan dan luas lantai yang akan dipasangi keramik.
+
+Setiap contoh harus memiliki:
+- Diketahui.
+- Ditanyakan.
+- Rumus.
+- Langkah penyelesaian.
+- Jawaban akhir.
+
+### 5. Integrasi Al-Qur'an
+
+Tampilkan bagian khusus bernama:
+
+**MATEMATIKA DALAM CAHAYA AL-QUR'AN**
+
+Isi:
+- Ayat dalam bahasa Arab.
+- Nama surah dan nomor ayat.
+- Terjemahan.
+- Konteks ayat.
+- Ringkasan tafsir.
+- Sumber tafsir.
+- Hubungan pesan ayat dengan keteraturan, ukuran, pengukuran, atau ketelitian.
+- Refleksi nilai Islami.
+
+Jangan mengklaim bahwa Al-Qur'an secara langsung mengajarkan rumus luas atau keliling persegi.
+
+# H. MATERI PERTEMUAN 2: SEGITIGA DAN SEGI BANYAK
+
+Buat halaman tersendiri melalui menu Pertemuan 2.
+
+Judul:
+
+**PERTEMUAN 2 – MENJELAJAHI SEGITIGA DAN SEGI BANYAK**
+
+### 1. Pengantar Islami
+
+Hubungkan materi dengan:
+- Motif bintang pada masjid.
+- Ornamen dinding.
+- Pola keramik.
+- Dekorasi arsitektur Islam.
+- Pola geometris yang memiliki keteraturan dan simetri.
+
+Tampilkan ilustrasi dan tandai bangun datar yang ditemukan.
+
+### 2. Materi Segitiga
+
+Jelaskan:
+- Pengertian segitiga.
+- Unsur-unsur segitiga.
+- Jumlah sisi dan titik sudut.
+- Jumlah sudut dalam segitiga.
+- Jenis segitiga berdasarkan panjang sisi.
+- Jenis segitiga berdasarkan besar sudut.
+- Sifat setiap jenis segitiga.
+- Rumus keliling.
+- Rumus luas.
+
+**Visualisasi interaktif segitiga:**
+
+- Segitiga sama sisi.
+- Segitiga sama kaki.
+- Segitiga sembarang.
+- Segitiga lancip.
+- Segitiga siku-siku.
+- Segitiga tumpul.
+- Tampilan tiga titik sudut.
+- Penanda besar sudut.
+- Jumlah sudut dalam 180°.
+- Perhitungan luas dan keliling otomatis.
+
+### 3. Materi Segi Banyak
+
+Jelaskan:
+- Pengertian segi banyak.
+- Ciri-ciri segi banyak.
+- Sisi dan titik sudut.
+- Segi banyak beraturan.
+- Segi banyak tidak beraturan.
+- Segi tiga.
+- Segi empat.
+- Segi lima.
+- Segi enam.
+- Segi delapan.
+- Keliling segi banyak.
+- Luas segi banyak sederhana jika sesuai dengan tingkat pembelajaran.
+
+**Visualisasi interaktif:**
+
+Sediakan pilihan berbagai bentuk segi banyak.
+
+Ketika siswa memilih bentuk, tampilkan:
+- Gambar bangun.
+- Nama bangun.
+- Jumlah sisi.
+- Jumlah titik sudut.
+- Karakteristik.
+- Keterangan beraturan atau tidak beraturan.
+
+### 4. Eksplorasi Sudut
+
+Buat fitur khusus yang menampilkan:
+- Sudut lancip.
+- Sudut siku-siku.
+- Sudut tumpul.
+- Sudut lurus.
+- Sudut refleks sebagai pengayaan.
+
+Gunakan busur sudut dan slider.
+
+Ketika siswa menggeser slider, besar sudut berubah dan kategori sudut ditampilkan secara otomatis.
+
+Hubungkan dengan sudut pada persegi, persegi panjang, dan segitiga.
+
+### 5. Contoh Soal
+
+**Contoh soal biasa:**
+
+Sebuah segitiga memiliki panjang sisi 6 cm, 8 cm, dan 10 cm. Tentukan keliling segitiga tersebut.
+
+**Contoh soal kontekstual Islami:**
+
+Sebuah ornamen dinding masjid berbentuk segitiga sama sisi dengan panjang sisi 20 cm. Pengrajin ingin memasang bingkai di sekeliling ornamen tersebut.
+
+Tentukan panjang bingkai yang diperlukan.
+
+Tambahkan contoh kontekstual segi banyak, misalnya motif dekorasi berbentuk segi enam.
+
+Berikan penyelesaian secara lengkap.
+
+### 6. Integrasi Al-Qur'an
+
+Tampilkan bagian Matematika dalam Cahaya Al-Qur'an dengan:
+- Ayat Al-Qur'an.
+- Nama surah dan nomor ayat.
+- Terjemahan.
+- Konteks ayat.
+- Ringkasan tafsir.
+- Sumber tafsir.
+- Hubungan pesan ayat dengan keteraturan, kreativitas, ketelitian, dan keindahan geometri.
+- Refleksi Islami.
+
+# I. FITUR EKSPLORASI BANGUN DATAR
+
+Buat halaman khusus yang memungkinkan siswa mengeksplorasi empat kategori:
+
+1. Persegi.
+2. Persegi panjang.
+3. Segitiga.
+4. Segi banyak.
+
+Setiap bentuk dapat diklik dan menampilkan:
+- Gambar interaktif.
+- Nama bangun.
+- Pengertian.
+- Sifat-sifat.
+- Jumlah sisi.
+- Jumlah titik sudut.
+- Jenis sudut.
+- Rumus keliling dan luas jika relevan.
+
+Gunakan visualisasi yang membantu pemahaman siswa.
+
+# J. FITUR KALKULATOR GEOMETRI
+
+Buat kalkulator interaktif untuk:
+
+1. Persegi.
+2. Persegi panjang.
+3. Segitiga.
+4. Segi banyak beraturan.
+
+Setiap kalkulator memiliki:
+- Input ukuran.
+- Tombol hitung.
+- Hasil.
+- Rumus.
+- Langkah penyelesaian.
+
+Ketentuan:
+- Persegi: input sisi, hasil keliling dan luas.
+- Persegi panjang: input panjang dan lebar, hasil keliling dan luas.
+- Segitiga: input alas dan tinggi untuk luas serta ketiga sisi untuk keliling.
+- Segi banyak beraturan: input jumlah sisi dan panjang sisi untuk keliling.
+
+Berikan validasi input dan pastikan hasil perhitungan benar.
+
+# K. FITUR MISI PENJELAJAH GEOMETRI ISLAMI
+
+Buat fitur permainan edukatif bernama:
+
+**"MISI PENJELAJAH GEOMETRI ISLAMI"**
+
+Fitur ini menjadi salah satu daya tarik utama website.
+
+Siswa berperan sebagai penjelajah yang menyelesaikan tantangan untuk menemukan bangun datar dalam lingkungan bernuansa Islam.
+
+### 1. Konsep Misi
+
+Buat beberapa misi berdasarkan materi.
+
+Contoh misi:
+
+**Misi 1 – Detektif Persegi**
+
+Siswa harus menemukan bentuk persegi pada gambar lantai masjid.
+
+**Misi 2 – Pencari Persegi Panjang**
+
+Siswa harus mengidentifikasi persegi panjang pada gambar jendela atau pintu masjid.
+
+**Misi 3 – Pemburu Segitiga**
+
+Siswa mencari bentuk segitiga pada ornamen geometris.
+
+**Misi 4 – Penjelajah Segi Banyak**
+
+Siswa mengidentifikasi bentuk segi lima, segi enam, dan segi delapan pada pola dekorasi.
+
+**Misi 5 – Arsitek Cilik**
+
+Siswa menyelesaikan permasalahan keliling atau luas pada objek yang memiliki konteks Islami.
+
+### 2. Mekanisme Misi
+
+Setiap misi memiliki:
+- Judul.
+- Cerita singkat.
+- Ilustrasi.
+- Instruksi.
+- Tantangan.
+- Pertanyaan.
+- Pilihan jawaban atau aktivitas interaktif.
+- Umpan balik.
+- Reward XP.
+
+Berikan respons ketika siswa menjawab benar maupun salah.
+
+Jangan hanya memberikan nilai. Berikan penjelasan konsep agar siswa belajar dari jawabannya.
+
+### 3. Progress Misi
+
+Tampilkan:
+- Misi yang sudah diselesaikan.
+- Misi yang belum diselesaikan.
+- Progress penyelesaian.
+- Total XP yang diperoleh.
+
+Pastikan setiap misi dapat dimainkan dan memiliki fungsi nyata.
+
+# L. FITUR KARTU HIKMAH DAN TADABBUR
+
+Buat fitur khusus bernama:
+
+**"KARTU HIKMAH: BELAJAR MATEMATIKA, MENEMUKAN MAKNA"**
+
+Fitur ini berisi kartu-kartu Islami yang dapat dibuka siswa setelah mempelajari materi atau menyelesaikan aktivitas.
+
+Setiap kartu harus berisi:
+
+1. Ayat Al-Qur'an dalam bahasa Arab.
+2. Nama surah dan nomor ayat.
+3. Terjemahan.
+4. Konteks ayat.
+5. Ringkasan tafsir dari sumber terpercaya.
+6. Hubungan pesan ayat dengan materi matematika.
+7. Pesan hikmah.
+8. Pertanyaan refleksi.
+
+Buat tampilan kartu dengan desain hijau, biru, dan kuning pastel.
+
+Contoh tema kartu:
+- Ketelitian dalam pengukuran.
+- Keteraturan dalam penciptaan.
+- Keindahan pola geometris.
+- Semangat menuntut ilmu.
+- Rasa syukur atas ilmu pengetahuan.
+
+Ketentuan penting:
+- Jangan mengarang ayat.
+- Jangan mengarang terjemahan atau tafsir.
+- Gunakan sumber terpercaya seperti Kementerian Agama RI dan Tafsir Ibnu Katsir.
+- Jangan memaksakan ayat seolah-olah menjelaskan rumus geometri secara langsung.
+- Bedakan makna ayat, tafsir, dan hubungan kontekstual dengan matematika.
+
+# M. FITUR PESAN INSPIRASI ISLAMI
+
+Buat fitur pesan inspirasi Islami yang muncul di beranda dan pada bagian tertentu dalam perjalanan belajar.
+
+Tampilkan pesan secara bergantian atau acak setiap kali siswa membuka halaman atau menyelesaikan aktivitas.
+
+Tema pesan:
+- Semangat menuntut ilmu.
+- Kejujuran dalam belajar.
+- Ketelitian dalam menghitung.
+- Kesabaran ketika menghadapi soal sulit.
+- Rasa syukur.
+- Menghargai ilmu pengetahuan.
+- Tidak mudah menyerah.
+
+Contoh pesan:
+
+"Belajar dengan tekun merupakan salah satu cara menghargai kesempatan yang Allah berikan."
+
+"Ketelitian dalam menghitung mengajarkan kita untuk bersikap cermat dalam kehidupan."
+
+"Jangan takut melakukan kesalahan, karena setiap proses belajar memberikan kesempatan untuk memahami lebih baik."
+
+Jika menggunakan ayat atau hadis, pastikan redaksi dan sumbernya dapat diverifikasi.
+
+Gunakan desain kartu motivasi dengan ilustrasi bulan sabit, bintang, dan ornamen geometri Islami.
+
+# N. FITUR KUIS DAN EVALUASI
+
+Buat dua kuis terpisah:
+
+- Kuis Pertemuan 1: 10 soal persegi dan persegi panjang.
+- Kuis Pertemuan 2: 10 soal segitiga dan segi banyak.
+
+Total terdapat 20 soal.
+
+### 1. Komposisi soal
+
+Pertemuan 1:
+- Pengertian persegi.
+- Sifat persegi.
+- Pengertian persegi panjang.
+- Sifat persegi panjang.
+- Sisi dan titik sudut.
+- Besar sudut.
+- Keliling.
+- Luas.
+- Identifikasi bangun pada gambar.
+- Soal cerita Islami tentang masjid atau musala.
+
+Pertemuan 2:
+- Pengertian segitiga.
+- Jenis segitiga berdasarkan sisi.
+- Jenis segitiga berdasarkan sudut.
+- Sifat segitiga.
+- Jumlah sudut segitiga.
+- Keliling dan luas.
+- Pengertian segi banyak.
+- Segi banyak beraturan dan tidak beraturan.
+- Identifikasi bentuk.
+- Soal cerita tentang ornamen geometri Islam.
+
+Gunakan variasi pilihan ganda dan soal perhitungan sederhana.
+
+### 2. Tampilan kuis
+
+Tampilkan:
+- Nomor soal.
+- Progres pengerjaan.
+- Pertanyaan.
+- Pilihan jawaban atau kolom jawaban.
+- Tombol periksa jawaban.
+
+### 3. Sistem clue atau petunjuk
+
+Jika siswa menjawab salah, jangan langsung memberikan jawaban benar.
+
+**Tahap 1: Lihat Petunjuk**
+
+Tampilkan clue yang membantu siswa berpikir tanpa membocorkan jawaban.
+
+Contoh:
+
+"Untuk menghitung luas persegi, ingat kembali hubungan antara panjang sisi dan luas."
+
+**Tahap 2: Lihat Pembahasan**
+
+Jika siswa masih kesulitan, sediakan tombol "Lihat Pembahasan".
+
+Tampilkan:
+- Diketahui.
+- Ditanyakan.
+- Rumus.
+- Langkah penyelesaian.
+- Jawaban akhir.
+- Penjelasan.
+
+Siswa tetap dapat melanjutkan kuis setelah membaca pembahasan.
+
+### 4. Jika jawaban benar
+
+Tampilkan notifikasi positif, penjelasan singkat, dan tombol soal berikutnya.
+
+### 5. Sistem penilaian
+
+- Setiap kuis terdiri dari 10 soal.
+- Nilai maksimal 100.
+- Jawaban benar tanpa bantuan mendapatkan nilai penuh.
+- Penggunaan clue dicatat.
+- Penggunaan pembahasan dicatat.
+- Jelaskan mekanisme skor secara transparan.
+
+### 6. Hasil kuis
+
+Tampilkan:
+- Nilai akhir.
+- Jumlah jawaban benar.
+- Jumlah jawaban salah.
+- Jumlah penggunaan clue.
+- Jumlah melihat pembahasan.
+- Persentase keberhasilan.
+- Materi yang perlu dipelajari kembali.
+- Rekomendasi belajar.
+
+# O. FITUR LEVEL, XP, DAN LENCANA PRESTASI
+
+Buat sistem gamifikasi bernama:
+
+**"PERJALANAN BELAJAR GEOMETRI ISLAMI"**
+
+Sistem ini membuat siswa memiliki pengalaman belajar bertahap dan termotivasi menyelesaikan setiap aktivitas.
+
+### 1. Sistem XP
+
+Berikan XP berdasarkan aktivitas yang berhasil diselesaikan.
+
+Contoh:
+- Menyelesaikan materi: 10 XP.
+- Menyelesaikan satu misi: 20 XP.
+- Menyelesaikan kuis: 30 XP.
+- Mengisi refleksi: 10 XP.
+- Menyelesaikan seluruh materi pertemuan: bonus XP.
+
+Atur agar XP tidak bisa diperoleh berulang kali hanya dengan mengklik tombol yang sama.
+
+### 2. Sistem Level
+
+Buat tingkatan level berdasarkan total XP.
+
+Contoh:
+
+| Level | Nama Level | Total XP |
+|---|---|---|
+| 1 | Penjelajah Pemula | 0–49 |
+| 2 | Pencari Bentuk | 50–99 |
+| 3 | Ahli Bangun Datar | 100–179 |
+| 4 | Detektif Geometri | 180–269 |
+| 5 | Arsitek Geometri Islami | 270 ke atas |
+
+Setiap level memiliki ikon dan ilustrasi yang menarik.
+
+Tampilkan progress bar menuju level berikutnya.
+
+### 3. Lencana Prestasi
+
+Sediakan lencana yang dapat diperoleh setelah menyelesaikan aktivitas tertentu.
+
+Contoh:
+- Penjelajah Persegi.
+- Ahli Persegi Panjang.
+- Detektif Segitiga.
+- Master Segi Banyak.
+- Pejuang Kuis.
+- Pecinta Ilmu.
+- Ahli Ketelitian.
+- Arsitek Geometri Islami.
+
+Ketika siswa mendapatkan lencana, tampilkan animasi penghargaan yang menyenangkan.
+
+### 4. Profil Perjalanan Belajar
+
+Buat halaman profil siswa yang berisi:
+- Nama siswa.
+- Level saat ini.
+- Total XP.
+- Progress menuju level selanjutnya.
+- Lencana yang sudah diperoleh.
+- Materi yang sudah diselesaikan.
+- Misi yang sudah diselesaikan.
+- Nilai kuis.
+- Riwayat aktivitas.
+
+### 5. Hubungan dengan pembelajaran
+
+Pastikan sistem level bukan sekadar permainan.
+
+Siswa harus memperoleh XP berdasarkan aktivitas belajar yang benar-benar dilakukan.
+
+Jangan memberikan penghargaan hanya karena membuka halaman. Utamakan penyelesaian materi, aktivitas, kuis, dan refleksi.
+
+# P. FITUR REFLEKSI PEMBELAJARAN
+
+Buat halaman refleksi yang dapat diakses melalui navbar dan juga muncul pada akhir setiap pertemuan.
+
+Nama fitur:
+
+**"REFLEKSI DIRI: ILMU, HIKMAH, DAN SYUKUR"**
+
+Setelah siswa menyelesaikan Pertemuan 1 atau Pertemuan 2, tampilkan halaman refleksi.
+
+### 1. Refleksi Pertemuan 1
+
+Pertanyaan:
+1. Apa hal baru yang kamu pelajari tentang persegi dan persegi panjang?
+2. Apa perbedaan sifat persegi dan persegi panjang?
+3. Bagian materi apa yang paling mudah kamu pahami?
+4. Bagian materi apa yang masih membuatmu kesulitan?
+5. Di mana kamu menemukan persegi dan persegi panjang dalam kehidupan sehari-hari?
+6. Mengapa ketelitian penting ketika melakukan pengukuran?
+
+### 2. Refleksi Pertemuan 2
+
+Pertanyaan:
+1. Apa hal baru yang kamu pelajari tentang segitiga dan segi banyak?
+2. Apa perbedaan jenis-jenis segitiga?
+3. Bagaimana cara mengenali segi banyak beraturan?
+4. Materi apa yang masih perlu kamu pelajari kembali?
+5. Di mana kamu menemukan bentuk segitiga dan segi banyak dalam lingkungan sekitar?
+6. Apa yang kamu pelajari dari keteraturan pola geometris dalam arsitektur Islam?
+
+### 3. Refleksi Islami
+
+Tambahkan pertanyaan:
+- Apa hubungan pembelajaran hari ini dengan rasa syukur kepada Allah?
+- Mengapa kita perlu bersikap jujur dan teliti dalam belajar?
+- Apa hikmah yang kamu dapatkan dari keteraturan bentuk dan ukuran?
+
+### 4. Bentuk Refleksi
+
+Sediakan:
+- Kolom jawaban bebas.
+- Pilihan tingkat pemahaman.
+- Pilihan tingkat kesulitan.
+- Penilaian diri menggunakan skala sederhana.
+
+Contoh pilihan tingkat pemahaman:
+- Sangat memahami.
+- Memahami.
+- Cukup memahami.
+- Masih membutuhkan bantuan.
+
+Tambahkan tombol "Simpan Refleksi".
+
+### 5. Integrasi dengan Level
+
+Setelah siswa mengisi dan menyimpan refleksi, berikan XP.
+
+Refleksi harus benar-benar disimpan dan dapat dibaca kembali oleh siswa.
+
+Jangan memberikan nilai benar atau salah terhadap pendapat pribadi siswa.
+
+# Q. SEJARAH GEOMETRI DALAM PERADABAN ISLAM
+
+Buat halaman khusus:
+
+**"JEJAK GEOMETRI DALAM PERADABAN ISLAM"**
+
+Bahas tokoh-tokoh yang memiliki kontribusi terhadap matematika dan geometri, misalnya:
+- Al-Khwarizmi.
+- Banu Musa.
+- Abu al-Wafa.
+- Ilmuwan Muslim lain yang relevan.
+
+Untuk setiap tokoh tampilkan:
+- Nama.
+- Ilustrasi atau representasi visual.
+- Periode kehidupan.
+- Kontribusi terhadap matematika atau geometri.
+- Penjelasan sederhana untuk siswa SMP.
+
+Tambahkan penerapan geometri dalam:
+- Arsitektur masjid.
+- Ornamen geometris.
+- Motif keramik.
+- Pola bintang.
+- Dekorasi bangunan Islam.
+
+Gunakan sumber sejarah yang kredibel. Jangan mengarang informasi.
+
+# R. FITUR REKAP NILAI
+
+Buat halaman khusus untuk menampilkan hasil belajar siswa.
+
+Sebelum memulai aktivitas kuis, siswa memasukkan nama.
+
+Tampilkan tabel:
+
+| No. | Nama Siswa | Nilai Pertemuan 1 | Nilai Pertemuan 2 | Rata-rata |
+|---|---|---|---|---|
+
+Tampilkan juga:
+- Jumlah jawaban benar.
+- Jumlah jawaban salah.
+- Penggunaan clue.
+- Penggunaan pembahasan.
+- Total XP.
+- Level.
+- Lencana.
+- Progress materi.
+- Progress misi.
+- Riwayat refleksi.
+
+Sediakan grafik perkembangan hasil belajar.
+
+Tambahkan tombol ekspor data CSV jika memungkinkan.
+
+Gunakan localStorage jika belum menggunakan database. Jelaskan bahwa data lokal hanya tersedia pada browser dan perangkat yang sama, kecuali website menggunakan sistem akun dan database.
+
+# S. INTEGRASI ISLAM SECARA KESELURUHAN
+
+Integrasi Islam harus hadir secara konsisten pada seluruh website.
+
+Tidak cukup hanya menambahkan kaligrafi atau gambar masjid.
+
+Integrasi Islam harus tampak melalui:
+1. Tema dan identitas website.
+2. Pengantar materi.
+3. Ayat Al-Qur'an dan tafsir.
+4. Kartu Hikmah.
+5. Pesan inspirasi Islami.
+6. Soal kontekstual.
+7. Misi Penjelajah Geometri.
+8. Sejarah geometri dalam peradaban Islam.
+9. Refleksi pembelajaran.
+10. Nilai karakter yang dikembangkan.
+
+Gunakan sumber terpercaya untuk ayat, terjemahan, tafsir, dan hadis.
+
+Pastikan hubungan antara pesan Islam dan konsep matematika dijelaskan secara tepat dan tidak dipaksakan.
+
+# T. ALUR PEMBELAJARAN WEBSITE
+
+Susun alur belajar siswa sebagai berikut:
+
+**BERANDA**
+↓
+Petunjuk Penggunaan
+↓
+Tujuan Pembelajaran
+↓
+**PERTEMUAN 1**
+Pengantar Islami → Materi Persegi → Materi Persegi Panjang → Eksplorasi → Contoh Soal → Kartu Hikmah → Kuis 10 Soal → Hasil Kuis → Refleksi
+↓
+**PERTEMUAN 2**
+Pengantar Islami → Materi Segitiga → Materi Segi Banyak → Eksplorasi Sudut → Contoh Soal → Kartu Hikmah → Kuis 10 Soal → Hasil Kuis → Refleksi
+↓
+Misi Penjelajah Geometri
+↓
+Kalkulator Geometri
+↓
+Sejarah Geometri Islam
+↓
+Rekap Nilai dan Profil Perjalanan Belajar
+↓
+Lencana dan Level
+
+Pesan inspirasi Islami dapat muncul di beranda dan di sela-sela aktivitas pembelajaran.
+
+# U. KETENTUAN TEKNIS WEBSITE
+
+1. Website responsif untuk desktop, tablet, dan smartphone.
+2. Navbar berfungsi dengan baik.
+3. Pertemuan 1 dan Pertemuan 2 tersedia langsung pada navbar.
+4. Semua tombol memiliki fungsi.
+5. Visualisasi bangun datar berjalan.
+6. Slider mengubah ukuran bangun.
+7. Kalkulator menghasilkan perhitungan benar.
+8. Misi dapat dimainkan.
+9. Kartu Hikmah dapat dibuka.
+10. Pesan inspirasi dapat ditampilkan.
+11. Kuis dapat memeriksa jawaban.
+12. Clue dan pembahasan berfungsi.
+13. Nilai dihitung otomatis.
+14. Refleksi dapat diisi dan disimpan.
+15. XP dan level bertambah sesuai aktivitas.
+16. Lencana dapat diperoleh.
+17. Rekap nilai dapat ditampilkan.
+18. Data tersimpan sesuai mekanisme penyimpanan yang digunakan.
+19. Tidak ada tombol dekoratif yang tidak berfungsi.
+20. Gunakan bahasa Indonesia yang komunikatif dan mudah dipahami.
+
+Gunakan struktur kode yang rapi, terorganisasi, dan mudah dikembangkan.
+
+# V. HASIL AKHIR YANG DIHARAPKAN
+
+Saya menginginkan sebuah website media pembelajaran yang:
+
+- Islami secara visual dan substansi.
+- Memiliki tema warna hijau, biru, dan kuning pastel.
+- Lucu, estetik, modern, dan cocok untuk siswa SMP.
+- Memiliki navbar yang lengkap.
+- Memiliki menu Pertemuan 1 dan Pertemuan 2 yang mudah ditemukan.
+- Memiliki materi matematika yang lengkap.
+- Memiliki ayat Al-Qur'an, terjemahan, tafsir, dan refleksi.
+- Memiliki visualisasi bangun datar interaktif.
+- Memiliki kalkulator geometri.
+- Memiliki kuis 10 soal pada setiap pertemuan.
+- Memiliki sistem clue dan pembahasan.
+- Memiliki Misi Penjelajah Geometri Islami.
+- Memiliki Kartu Hikmah dan Pesan Inspirasi Islami.
+- Memiliki fitur refleksi.
+- Memiliki sistem XP, level, dan lencana prestasi.
+- Memiliki rekap nilai siswa.
+
+**PENTING: Jangan hanya membuat mockup, desain statis, atau halaman yang tombolnya tidak berfungsi. Bangun website yang benar-benar interaktif dan dapat digunakan siswa.**
+
+Lakukan pengujian terhadap seluruh halaman, menu, navigasi, rumus, kalkulator, kuis, clue, pembahasan, misi, refleksi, XP, level, lencana, dan penyimpanan data sebelum menyelesaikan website.
+
+Mulailah membangun website GEOMETRI ISLAMI secara lengkap sesuai seluruh ketentuan di atas.

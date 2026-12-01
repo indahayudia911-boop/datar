@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+
+  --color-bright-green: #47FF75;
+  --color-deep-green: #087F2E;
+  --color-light-green: #E8FFEE;
+  --color-bright-blue: #2599FF;
+  --color-light-blue: #EAF5FF;
+  --color-bright-yellow: #FFDE59;
+  --color-soft-yellow: #FFF6C7;
+  --color-cream: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.islamic-grid-bg {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(37, 153, 255, 0.14) 1.6px, transparent 1.6px),
+    radial-gradient(circle at 60px 60px, rgba(71, 255, 117, 0.24) 1.8px, transparent 1.8px);
+  background-size: 80px 80px;
+}
+
+/* Custom Range Slider Styling */
+input[type="range"].geo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 999px;
+  background: #EAF5FF;
+  border: 1px solid #2599FF;
+  outline: none;
+}
+
+input[type="range"].geo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #2599FF;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(37, 153, 255, 0.45);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].geo-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].geo-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #2599FF;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(37, 153, 255, 0.45);
+  cursor: pointer;
+}
